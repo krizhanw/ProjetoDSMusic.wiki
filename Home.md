@@ -5,7 +5,8 @@ O projeto DSMusic consiste na criação de um sistema que seja utilizado por pro
 
 Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e o mundo musical.
 
-INTEGRANTES
+### INTEGRANTES
+
 Marcos Vinicius, 31856934, git: marcovini4887
 
 Krizhan Wesley, 31896839, git: krizhanw
