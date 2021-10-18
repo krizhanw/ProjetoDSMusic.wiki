@@ -11,6 +11,8 @@ Marcos Vinicius, 31856934, git: marcovini4887
 
 Krizhan Wesley, 31896839, git: krizhanw
 
+### Partes do projeto:
+
 [Diagrama de classes](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Class%20Diagram.jpg)
 
 [Diagrama de casos de uso](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Usecase%20diagram.jpg)
