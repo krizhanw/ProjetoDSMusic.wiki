@@ -10,6 +10,8 @@ Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reco
 
 [Diagrama de classes](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Class%20Diagram.jpg)
 
+[Diagrama de atividade](https://github.com/krizhanw/ProjetoDSMusic/blob/951748fa81cce5ed23c5ae682669d523a8124557/Diagrama%20pedido.jpg)
+
 [Diagrama de casos de uso](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Usecase%20diagram.jpg)
 
 [Wireframe Homepage](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20DS%20II%20-%20Home.png)
