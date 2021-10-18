@@ -16,6 +16,7 @@ Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reco
 
 [Wireframe tela de compras](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20Tela%20de%20Compras.jpeg)
 
+
 ### INTEGRANTES
 
 Marcos Vinicius, 31856934, git: marcovini4887
