@@ -5,11 +5,6 @@ O projeto DSMusic consiste na criação de um sistema que seja utilizado por pro
 
 Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e o mundo musical.
 
-### INTEGRANTES
-
-Marcos Vinicius, 31856934, git: marcovini4887
-
-Krizhan Wesley, 31896839, git: krizhanw
 
 ### Partes do projeto:
 
@@ -20,4 +15,10 @@ Krizhan Wesley, 31896839, git: krizhanw
 [Wireframe Homepage](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20DS%20II%20-%20Home.png)
 
 [Wireframe tela de compras](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20Tela%20de%20Compras.jpeg)
+
+### INTEGRANTES
+
+Marcos Vinicius, 31856934, git: marcovini4887
+
+Krizhan Wesley, 31896839, git: krizhanw
 
