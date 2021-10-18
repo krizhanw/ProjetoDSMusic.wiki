@@ -14,6 +14,8 @@ Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reco
 
 [Wireframe Homepage](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20DS%20II%20-%20Home.png)
 
+[Wireframe cadastro do comprador](https://github.com/krizhanw/ProjetoDSMusic/blob/f9440e78f42a0ac1307e3bd481dac0e566ed78a8/Wireframe%20Cadastro%20Comprador.jpeg)
+
 [Wireframe tela de compras](https://github.com/krizhanw/ProjetoDSMusic/blob/3570371cb3cc8c794c1030a3a9e6cb9919d728ce/Wireframe%20Tela%20de%20Compras.jpeg)
 
 
